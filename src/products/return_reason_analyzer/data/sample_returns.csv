@@ -1,0 +1,139 @@
+return_id,date,sku,product,quantity,refund,unit_cost,shipping_cost,handling_cost,resaleable,reason
+R0001,2026-09-01,BOT-03,Trail Boot,1,130,44,4.76,3.5,yes,Way too tight around the arms
+R0002,2026-09-02,JKT-01,Ridge Rain Jacket,1,95,38,6.45,3.5,yes,"Too narrow for my feet, toes hurt"
+R0003,2026-09-02,KET-07,Pour Kettle,1,55,19,5.32,3.5,no,Stopped working after three days
+R0004,2026-09-03,LMP-04,Arc Desk Lamp,1,59,21,5.99,3.5,yes,n/a
+R0005,2026-09-04,BOT-03,Trail Boot,1,130,44,8.66,3.5,yes,Sleeves too long
+R0006,2026-09-04,JKT-01,Ridge Rain Jacket,1,95,38,5.32,3.5,no,Zip broke the first time I wore it
+R0007,2026-09-04,RUG-06,Flatweave Rug,1,140,49,14.82,3.5,yes,Different shade to the website
+R0008,2026-09-05,JKT-01,Ridge Rain Jacket,1,95,38,4.92,3.5,yes,Way too tight around the arms
+R0009,2026-09-05,TEE-02,Everyday Tee,1,22,6,5.43,3.5,yes,"Too small, needed a size up"
+R0010,2026-09-06,JKT-01,Ridge Rain Jacket,1,95,38,4.96,3.5,yes,"Too narrow for my feet, toes hurt"
+R0011,2026-09-06,MUG-05,Stoneware Mug Set,1,34,11,5.08,3.5,no,Dented and the box was torn
+R0012,2026-09-06,MUG-05,Stoneware Mug Set,1,34,11,8.82,3.5,no,Two were chipped when I opened the box
+R0013,2026-09-06,TEE-02,Everyday Tee,1,22,6,4.72,3.5,yes,Feels cheap
+R0014,2026-09-07,LMP-04,Arc Desk Lamp,1,59,21,5.75,3.5,yes,Kids did not take to it
+R0015,2026-09-07,MUG-05,Stoneware Mug Set,1,34,11,7.9,3.5,no,"Arrived in pieces, box was crushed"
+R0016,2026-09-07,RUG-06,Flatweave Rug,1,140,49,13.52,3.5,yes,Looks lighter than online
+R0017,2026-09-07,RUG-06,Flatweave Rug,1,140,49,16.6,3.5,yes,Looks lighter than online
+R0018,2026-09-07,TEE-02,Everyday Tee,1,22,6,6.45,3.5,yes,"Runs large, sent back for a smaller one"
+R0019,2026-09-08,TEE-02,Everyday Tee,1,22,6,8.85,3.5,yes,Found it cheaper elsewhere
+R0020,2026-09-08,TEE-02,Everyday Tee,1,22,6,8.14,3.5,yes,Sleeves too long
+R0021,2026-09-10,JKT-01,Ridge Rain Jacket,1,95,38,6.26,3.5,yes,"Too narrow for my feet, toes hurt"
+R0022,2026-09-10,TEE-02,Everyday Tee,1,22,6,8.9,3.5,yes,"Too big, looks baggy"
+R0023,2026-09-12,RUG-06,Flatweave Rug,1,140,49,14.28,3.5,yes,Different shade to the website
+R0024,2026-09-13,MUG-05,Stoneware Mug Set,1,34,11,7.36,3.5,no,Two were chipped when I opened the box
+R0025,2026-09-14,TEE-02,Everyday Tee,1,22,6,8.38,3.5,yes,Sent me the wrong size
+R0026,2026-09-15,TEE-02,Everyday Tee,1,22,6,4.18,3.5,yes,Looks lighter than online
+R0027,2026-09-16,TEE-02,Everyday Tee,1,22,6,6.11,3.5,yes,Changed my mind
+R0028,2026-09-16,TEE-02,Everyday Tee,1,22,6,6.87,3.5,no,Itchy material and loose threads
+R0029,2026-09-17,JKT-01,Ridge Rain Jacket,1,95,38,7.59,3.5,yes,Runs small across the shoulders
+R0030,2026-09-17,KET-07,Pour Kettle,1,55,19,6.61,3.5,yes,Received a different colour
+R0031,2026-09-17,TEE-02,Everyday Tee,1,22,6,6.91,3.5,yes,Feels cheap
+R0032,2026-09-17,TEE-02,Everyday Tee,1,22,6,4.22,3.5,yes,Runs small across the shoulders
+R0033,2026-09-19,MUG-05,Stoneware Mug Set,1,34,11,5.5,3.5,no,"Arrived in pieces, box was crushed"
+R0034,2026-09-20,BOT-03,Trail Boot,1,130,44,8.55,3.5,yes,Runs small across the shoulders
+R0035,2026-09-20,MUG-05,Stoneware Mug Set,1,34,11,6.09,3.5,no,"Arrived in pieces, box was crushed"
+R0036,2026-09-21,BOT-03,Trail Boot,1,130,44,8.81,3.5,yes,Way too tight around the arms
+R0037,2026-09-22,TEE-02,Everyday Tee,1,22,6,8.52,3.5,,Different shade to the website
+R0038,2026-09-24,BOT-03,Trail Boot,1,130,44,8.27,3.5,yes,Itchy material and loose threads
+R0039,2026-09-24,LMP-04,Arc Desk Lamp,1,59,21,7.82,3.5,no,Stopped working after three days
+R0040,2026-09-24,MUG-05,Stoneware Mug Set,1,34,11,5.84,3.5,no,Cracked on arrival
+R0041,2026-09-24,MUG-05,Stoneware Mug Set,1,34,11,5.59,3.5,no,Dented and the box was torn
+R0042,2026-09-25,KET-07,Pour Kettle,1,55,19,8.58,3.5,no,Stopped working after three days
+R0043,2026-09-25,LMP-04,Arc Desk Lamp,1,59,21,8.04,3.5,no,Lid leaks when pouring
+R0044,2026-09-26,JKT-01,Ridge Rain Jacket,1,95,38,6.24,3.5,yes,Runs small across the shoulders
+R0045,2026-09-26,KET-07,Pour Kettle,1,55,19,7.91,3.5,no,Stopped working after three days
+R0046,2026-09-26,KET-07,Pour Kettle,1,55,19,8.23,3.5,yes,Wobbles even on a flat table
+R0047,2026-09-27,TEE-02,Everyday Tee,1,22,6,4.55,3.5,yes,Different shade to the website
+R0048,2026-09-27,TEE-02,Everyday Tee,1,22,6,6.88,3.5,yes,"Too small, needed a size up"
+R0049,2026-09-28,KET-07,Pour Kettle,1,55,19,7.04,3.5,no,Doesn't turn on
+R0050,2026-09-29,LMP-04,Arc Desk Lamp,1,59,21,4.04,3.5,no,Doesn't turn on
+R0051,2026-09-29,MUG-05,Stoneware Mug Set,1,34,11,5.26,3.5,no,Two were chipped when I opened the box
+R0052,2026-09-29,RUG-06,Flatweave Rug,1,140,49,14.78,3.5,yes,"Flimsy, not worth the money"
+R0053,2026-09-30,MUG-05,Stoneware Mug Set,1,34,11,4.56,3.5,no,Two were chipped when I opened the box
+R0054,2026-10-03,JKT-01,Ridge Rain Jacket,1,95,38,5.02,3.5,yes,Colour is much darker than the photos
+R0055,2026-10-03,KET-07,Pour Kettle,1,55,19,5.23,3.5,yes,Arrived too late for the birthday
+R0056,2026-10-05,LMP-04,Arc Desk Lamp,1,59,21,7.71,3.5,no,Stopped working after three days
+R0057,2026-10-06,BOT-03,Trail Boot,1,130,44,7.36,3.5,yes,Arrived too late for the birthday
+R0058,2026-10-06,RUG-06,Flatweave Rug,1,140,49,13.62,3.5,yes,Colour is much darker than the photos
+R0059,2026-10-06,TEE-02,Everyday Tee,1,22,6,7.33,3.5,yes,"Runs large, sent back for a smaller one"
+R0060,2026-10-07,JKT-01,Ridge Rain Jacket,1,95,38,8.36,3.5,yes,"Too small, needed a size up"
+R0061,2026-10-08,KET-07,Pour Kettle,1,55,19,8.23,3.5,yes,Received a different colour
+R0062,2026-10-08,KET-07,Pour Kettle,1,55,19,7.59,3.5,no,Stopped working after three days
+R0063,2026-10-08,TEE-02,Everyday Tee,1,22,6,4.58,3.5,yes,"Ordered two, keeping one"
+R0064,2026-10-10,JKT-01,Ridge Rain Jacket,1,95,38,4.86,3.5,yes,Runs small across the shoulders
+R0065,2026-10-12,RUG-06,Flatweave Rug,1,140,49,15.98,3.5,yes,Smells strongly of chemicals
+R0066,2026-10-13,BOT-03,Trail Boot,1,130,44,6.06,3.5,yes,Way too tight around the arms
+R0067,2026-10-13,LMP-04,Arc Desk Lamp,1,59,21,4.48,3.5,no,Lid leaks when pouring
+R0068,2026-10-15,BOT-03,Trail Boot,1,130,44,5.11,3.5,yes,"Too big, looks baggy"
+R0069,2026-10-15,MUG-05,Stoneware Mug Set,1,34,11,4.6,3.5,yes,Arrived too late for the birthday
+R0070,2026-10-16,JKT-01,Ridge Rain Jacket,1,95,38,8.72,3.5,yes,Way too tight around the arms
+R0071,2026-10-17,BOT-03,Trail Boot,1,130,44,4.44,3.5,yes,"Too narrow for my feet, toes hurt"
+R0072,2026-10-17,MUG-05,Stoneware Mug Set,1,34,11,7.58,3.5,no,Dented and the box was torn
+R0073,2026-10-17,TEE-02,Everyday Tee,1,22,6,5.81,3.5,yes,Sent me the wrong size
+R0074,2026-10-17,TEE-02,Everyday Tee,1,22,6,8.61,3.5,,Smells strongly of chemicals
+R0075,2026-10-19,RUG-06,Flatweave Rug,1,140,49,16.17,3.5,yes,Found it cheaper elsewhere
+R0076,2026-10-19,RUG-06,Flatweave Rug,1,140,49,14.06,3.5,yes,Looks lighter than online
+R0077,2026-10-20,LMP-04,Arc Desk Lamp,1,59,21,4.85,3.5,no,Zip broke the first time I wore it
+R0078,2026-10-20,MUG-05,Stoneware Mug Set,1,34,11,7.85,3.5,yes,Arrived too late for the birthday
+R0079,2026-10-20,MUG-05,Stoneware Mug Set,1,34,11,8.27,3.5,no,Dented and the box was torn
+R0080,2026-10-21,MUG-05,Stoneware Mug Set,1,34,11,5.39,3.5,no,Cracked on arrival
+R0081,2026-10-21,MUG-05,Stoneware Mug Set,1,34,11,7.68,3.5,no,Dented and the box was torn
+R0082,2026-10-22,LMP-04,Arc Desk Lamp,1,59,21,7.57,3.5,no,Cracked on arrival
+R0083,2026-10-22,TEE-02,Everyday Tee,1,22,6,6.29,3.5,yes,Smells strongly of chemicals
+R0084,2026-10-23,BOT-03,Trail Boot,1,130,44,6.61,3.5,yes,Found it cheaper elsewhere
+R0085,2026-10-24,TEE-02,Everyday Tee,1,22,6,5.86,3.5,yes,Smells strongly of chemicals
+R0086,2026-10-27,BOT-03,Trail Boot,1,130,44,8.08,3.5,yes,Way too tight around the arms
+R0087,2026-10-27,LMP-04,Arc Desk Lamp,1,59,21,8.97,3.5,yes,Wobbles even on a flat table
+R0088,2026-10-27,MUG-05,Stoneware Mug Set,1,34,11,8.03,3.5,no,Cracked on arrival
+R0089,2026-10-27,TEE-02,Everyday Tee,1,22,6,7.1,3.5,yes,No longer needed
+R0090,2026-10-28,JKT-01,Ridge Rain Jacket,1,95,38,8.02,3.5,yes,"Too narrow for my feet, toes hurt"
+R0091,2026-10-29,KET-07,Pour Kettle,1,55,19,7.78,3.5,no,Lid leaks when pouring
+R0092,2026-10-29,LMP-04,Arc Desk Lamp,1,59,21,5.13,3.5,no,Stopped working after three days
+R0093,2026-10-30,RUG-06,Flatweave Rug,1,140,49,14.49,3.5,yes,Mi hija ya tiene uno igual
+R0094,2026-10-31,LMP-04,Arc Desk Lamp,1,59,21,7.34,3.5,yes,No longer needed
+R0095,2026-11-01,BOT-03,Trail Boot,1,130,44,5.18,3.5,yes,Runs small across the shoulders
+R0096,2026-11-01,KET-07,Pour Kettle,1,55,19,4.71,3.5,no,Two were chipped when I opened the box
+R0097,2026-11-02,TEE-02,Everyday Tee,1,22,6,4.75,3.5,yes,Itchy material and loose threads
+R0098,2026-11-02,TEE-02,Everyday Tee,1,22,6,5.34,3.5,yes,Sent me the wrong size
+R0099,2026-11-02,TEE-02,Everyday Tee,1,22,6,4.63,3.5,yes,"Too small, needed a size up"
+R0100,2026-11-03,JKT-01,Ridge Rain Jacket,1,95,38,7.61,3.5,yes,"Ordered two, keeping one"
+R0101,2026-11-04,JKT-01,Ridge Rain Jacket,1,95,38,8.15,3.5,no,Zip broke the first time I wore it
+R0102,2026-11-04,LMP-04,Arc Desk Lamp,1,59,21,4.45,3.5,no,Zip broke the first time I wore it
+R0103,2026-11-04,MUG-05,Stoneware Mug Set,1,34,11,4.3,3.5,yes,Colour is much darker than the photos
+R0104,2026-11-06,BOT-03,Trail Boot,1,130,44,4.83,3.5,yes,Runs small across the shoulders
+R0105,2026-11-06,BOT-03,Trail Boot,1,130,44,6.5,3.5,yes,Sleeves too long
+R0106,2026-11-06,LMP-04,Arc Desk Lamp,1,59,21,6.17,3.5,no,Cracked on arrival
+R0107,2026-11-06,LMP-04,Arc Desk Lamp,1,59,21,5.5,3.5,yes,No longer needed
+R0108,2026-11-06,LMP-04,Arc Desk Lamp,1,59,21,4.89,3.5,no,Zip broke the first time I wore it
+R0109,2026-11-08,BOT-03,Trail Boot,1,130,44,4.74,3.5,yes,"Too big, looks baggy"
+R0110,2026-11-10,LMP-04,Arc Desk Lamp,1,59,21,4.04,3.5,no,Two were chipped when I opened the box
+R0111,2026-11-10,RUG-06,Flatweave Rug,1,140,49,14.71,3.5,,Different shade to the website
+R0112,2026-11-10,TEE-02,Everyday Tee,1,22,6,8.45,3.5,yes,No longer needed
+R0113,2026-11-11,LMP-04,Arc Desk Lamp,1,59,21,8.76,3.5,yes,It wobbles and will not sit flat on the table
+R0114,2026-11-14,JKT-01,Ridge Rain Jacket,1,95,38,4.99,3.5,yes,Runs small across the shoulders
+R0115,2026-11-14,JKT-01,Ridge Rain Jacket,1,95,38,6.0,3.5,no,Zip broke the first time I wore it
+R0116,2026-11-15,JKT-01,Ridge Rain Jacket,1,95,38,8.74,3.5,no,Zip broke the first time I wore it
+R0117,2026-11-16,BOT-03,Trail Boot,1,130,44,8.95,3.5,yes,Feels cheap
+R0118,2026-11-16,TEE-02,Everyday Tee,1,22,6,5.66,3.5,yes,"Runs large, sent back for a smaller one"
+R0119,2026-11-17,RUG-06,Flatweave Rug,1,140,49,14.88,3.5,yes,Pattern makes the room feel busy
+R0120,2026-11-18,JKT-01,Ridge Rain Jacket,1,95,38,5.14,3.5,yes,Looks lighter than online
+R0121,2026-11-19,JKT-01,Ridge Rain Jacket,1,95,38,4.46,3.5,yes,Changed my mind
+R0122,2026-11-20,TEE-02,Everyday Tee,1,22,6,5.18,3.5,yes,Found it cheaper elsewhere
+R0123,2026-11-22,RUG-06,Flatweave Rug,1,140,49,13.63,3.5,yes,Found it cheaper elsewhere
+R0124,2026-11-24,BOT-03,Trail Boot,1,130,44,6.93,3.5,yes,Way too tight around the arms
+R0125,2026-11-24,JKT-01,Ridge Rain Jacket,1,95,38,5.84,3.5,yes,"Too small, needed a size up"
+R0126,2026-11-24,MUG-05,Stoneware Mug Set,1,34,11,5.75,3.5,no,Dented and the box was torn
+R0127,2026-11-24,TEE-02,Everyday Tee,1,22,6,5.02,3.5,no,"Flimsy, not worth the money"
+R0128,2026-11-25,BOT-03,Trail Boot,1,130,44,4.73,3.5,yes,Found it cheaper elsewhere
+R0129,2026-11-25,JKT-01,Ridge Rain Jacket,1,95,38,7.89,3.5,yes,Way too tight around the arms
+R0130,2026-11-26,BOT-03,Trail Boot,1,130,44,8.87,3.5,yes,"Ordered two, keeping one"
+R0131,2026-11-26,JKT-01,Ridge Rain Jacket,1,95,38,7.59,3.5,no,Lid leaks when pouring
+R0132,2026-11-27,JKT-01,Ridge Rain Jacket,1,95,38,8.57,3.5,yes,Runs small across the shoulders
+R0133,2026-11-27,RUG-06,Flatweave Rug,1,140,49,14.62,3.5,yes,Colour is much darker than the photos
+R0134,2026-11-28,JKT-01,Ridge Rain Jacket,1,95,38,6.23,3.5,yes,"Ordered two, keeping one"
+R0135,2026-11-28,KET-07,Pour Kettle,1,55,19,8.3,3.5,no,Dented and the box was torn
+R0136,2026-11-28,MUG-05,Stoneware Mug Set,1,34,11,7.16,3.5,yes,Found it cheaper elsewhere
+R0137,2026-11-29,BOT-03,Trail Boot,1,130,44,7.56,3.5,yes,Arrived too late for the birthday
+R0138,2026-11-29,MUG-05,Stoneware Mug Set,1,34,11,4.31,3.5,yes,Changed my mind
