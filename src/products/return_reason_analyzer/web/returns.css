@@ -1,0 +1,11 @@
+.wide{max-width:1240px}.columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+.columns h2{margin-top:28px}#cause h2:first-child{margin-top:0}
+#headline{font-size:1.6rem;font-weight:600;margin:0}#subline{margin:4px 0 0}
+#causes button,.product{border:0;background:none;padding:0;text-align:left;font-weight:600;color:var(--act)}#causes button:hover,.product:hover{background:none;text-decoration:underline}
+#causes tr.on td{background:#eef3f6}#causes meter{height:10px;min-width:70px}#causes td:last-child{text-align:right}
+#hotspots{list-style:none;padding:0}#hotspots li{padding:8px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#search input{flex:1 1 200px}
+.item{border-top:1px solid var(--line);padding:10px 0;overflow-wrap:anywhere}.item p{margin:0 0 4px;white-space:pre-wrap}.item select{margin-top:4px}
+.slider{background:var(--desk);padding:12px 16px;border-radius:5px;margin:16px 0}.slider input{width:100%;padding:0}.slider output{display:block}
+.removed{color:var(--bad)}
+@media(max-width:900px){.columns{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Return reason analyzer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="returns.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Return reason analyzer</strong>
+  <nav aria-label="Main"><a href="#new">Add returns</a><a href="#sets">Reports</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="new-view" class="page" hidden>
+  <h1>See what your returns really cost</h1>
+  <p>Add a CSV export of your returns. You get the loss for each cause, the products behind it and what to fix first. The built-in rules read English notes. You or the AI can label the others.</p>
+  <form id="upload" class="stack">
+    <label>Name <input name="name" maxlength="120" placeholder="May returns"></label>
+    <label>Returns CSV <input type="file" name="returns" accept=".csv,text/csv" required><small>Needs return_id, sku and reason. For costs, add unit_cost, shipping_cost, handling_cost and resaleable (yes or no). Optional: date (2026-05-31), product, quantity, refund. Up to 10,000 returns.</small></label>
+    <label>Units sold CSV, optional <input type="file" name="sales" accept=".csv,text/csv"><small>Columns sku and units_sold. Used for return rates.</small></label>
+    <div class="row"><button class="main">Work out the causes</button><button type="button" id="sample">Use an example shop</button></div>
+  </form>
+</main>
+<main id="sets-view" class="page" hidden>
+  <h1>Reports</h1>
+  <div class="scroll"><table><thead><tr><th scope="col">Name</th><th scope="col">Returns</th><th scope="col">Added</th></tr></thead><tbody id="set-list"></tbody></table></div>
+  <div class="row"><button id="older" type="button" hidden>Show older</button></div>
+</main>
+<main id="set-view" class="page wide" hidden>
+  <h1 id="title"></h1>
+  <p id="notice" class="note" hidden></p>
+  <div id="report" class="columns" hidden>
+    <section aria-label="Figures">
+      <p id="headline"></p>
+      <p id="subline" class="soft"></p>
+      <h2>Loss by cause</h2>
+      <div class="scroll"><table><thead><tr><th scope="col">Cause</th><th scope="col">Loss</th><th scope="col">Returns</th></tr></thead><tbody id="causes"></tbody></table></div>
+      <h2>Products that stand out</h2>
+      <p class="soft">One cause is clearly more common for them than for your other products.</p>
+      <ul id="hotspots"></ul>
+      <h2>Search the notes</h2>
+      <form id="search" class="row" role="search"><input name="query" type="search" aria-label="Search the notes" maxlength="200" required placeholder="stitching came apart"><button>Search</button></form>
+      <div id="found" aria-live="polite"></div>
+      <h2>Written brief</h2>
+      <div id="brief" aria-live="polite"></div>
+    </section>
+    <section id="detail" tabindex="-1" aria-label="Chosen cause"><div id="cause"></div><h2 id="notes-title">Notes</h2><div id="notes"></div><button id="more-notes" type="button" hidden>Show more notes</button></section>
+  </div>
+  <div class="row"><button id="delete" type="button">Delete report</button></div>
+</main>
+</body>
+</html>
